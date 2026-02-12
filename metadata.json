@@ -1,0 +1,5 @@
+{
+  "name": "LinguaFlow AI Tutor",
+  "description": "An interactive, AI-powered language learning tutor featuring real-time grammatical feedback, personalized goal tracking, and dynamic conversation modes using Google Gemini.",
+  "requestFramePermissions": []
+}
